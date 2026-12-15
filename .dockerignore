@@ -1,0 +1,20 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+.git
+.gitignore
+.venv
+.vntrader
+.env
+.env.*
+!.env.example
+__pycache__
+*.pyc
+.DS_Store
+data/
+results/
+paper/
+news/
+deploy/
+.github/
+*.md
+docker-compose.yml
+Dockerfile

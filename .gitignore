@@ -1,0 +1,22 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+.venv/
+.vntrader/
+data/
+__pycache__/
+*.pyc
+.DS_Store
+paper/
+# 监测器运行时状态（不提交）
+news/seen.json
+news/boards_cache.json
+.env
+.env.*
+*.local
+# 日志 / 安装器 / 临时目录（本地运行产物，不提交）
+*.log
+get-pip.py
+logs/
+.tmp/
+tmp*/
+
+!.env.example

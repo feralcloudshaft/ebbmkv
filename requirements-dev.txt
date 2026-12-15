@@ -1,0 +1,4 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# 开发/测试依赖（在 requirements.txt 之上额外安装）
+#   .venv/Scripts/python.exe -m pip install -r requirements-dev.txt
+pytest
